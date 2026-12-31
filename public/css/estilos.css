@@ -338,6 +338,7 @@ footer div ul li a{
 
     .contenedor-nosotros{
         flex-direction: column;
+        
     }
     .contenedor-nosotros div img{
         width: 100%;
@@ -345,6 +346,7 @@ footer div ul li a{
 
     .texto{
         width: 100%;
+        line-height: 1.2;
     }
 
     .items li{
