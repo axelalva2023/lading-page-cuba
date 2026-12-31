@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/estilos.css">
+    <title>Cuba | La isla bonita</title>
+</head>
+<body>
+    <header>
+        <a href="#hero"><img src="./img/logo.jpg" alt="logo-de-pagina"></a>
+        <nav>
+            <input type="checkbox" id="main-menu" name="main-menu">
+            <label for="main-menu" class="cerrar"><i class="fa-solid fa-bars-staggered"></i></label>
+            <ul class="menu-navegacion">
+                <li class="cerrar"><label for="main-menu"><i class="fa-solid fa-x"></i></label></li>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero" id="hero">
+            <h1 id="parrafo"></h1>
+            <a href="#contacto">Visetenos YA</a>
+        </section>
+        <section class="nosotros" id="nosotros">
+            <div class="contenedor-nosotros">
+            <div>
+                <img src="./img/foto-nosotros.jpg" alt="foto-nosotros">
+            </div>
+            <div class="texto">
+                <h2>Nosotros:</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tenetur eveniet expedita ratione saepe ea, odit tempore odio repudiandae nisi, enim excepturi sint sed molestias at asperiores corporis, beatae velit et. Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam eveniet beatae explicabo repellat accusamus magnam esse nemo, veritatis temporibus, inventore deserunt unde. Natus temporibus aliquid totam iure voluptatum asperiores doloribus!</p>
+                <ul class="items">
+                    <li>Asesoramiento personalizado</li>
+                    <li>Respaldo y seguridad</li>
+                    <li>Experiencias auténticas</li>
+                </ul>
+            </div>
+            </div>
+        </section>
+        <section class="servicios" id="servicios">
+            <div class="contenedor-servicios">
+            <div>
+                <img src="./img/foto-servicios.jpg" alt="foto-servicios">
+            </div>
+            <div class="texto">
+                <h2>Servicios:</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tenetur eveniet expedita ratione saepe ea, odit tempore odio repudiandae nisi, enim excepturi sint sed molestias at asperiores corporis, beatae velit et. Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti dolor quidem necessitatibus distinctio voluptatibus debitis exercitationem culpa aliquam, animi a harum repudiandae perspiciatis suscipit modi similique unde minima! Nulla, voluptatem.</p><ul class="items">
+                    <li>Asesoramiento personalizado</li>
+                    <li>Respaldo y seguridad</li>
+                    <li>Experiencias auténticas</li>
+                </ul>            </div>
+            </div>
+        </section>
+        <section class="testimonios" id="testimonios">
+            <h2 class="separador"><span class="linea">TESTIMONIOS:</span></h2>
+            <div class="contenedor-testimonios">
+                <div>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aperiam molestias laboriosam cum, aut, quod aliquid doloremque deserunt fugit optio exercitationem vel ratione error repellat repellendus dolores. Neque quaerat iusto assumenda!</p>
+                    <h3>Nombre</h3>
+                    <img src="./img/testimonio1.webp" alt="foto-persona">
+                </div>
+                 <div>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aperiam molestias laboriosam cum, aut, quod aliquid doloremque deserunt fugit optio exercitationem vel ratione error repellat repellendus dolores. Neque quaerat iusto assumenda!</p>
+                    <h3>Nombre</h3>
+                    <img src="./img/testimonio2.webp" alt="foto-persona">
+                </div>
+                 <div>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aperiam molestias laboriosam cum, aut, quod aliquid doloremque deserunt fugit optio exercitationem vel ratione error repellat repellendus dolores. Neque quaerat iusto assumenda!</p>
+                    <h3>Nombre</h3>
+                    <img src="./img/testimonio3.webp" alt="foto-persona">
+                </div>
+            </div>
+        </section>
+        <section class="contacto" id="contacto">
+            <h2 class="separador"><span class="linea">CONTACTO:</span></h2>
+            <div class="contenedor-contacto">
+                <div>
+                    <form id="formulario" class="modo-claro">
+                        <h3>Complete el formulario:</h3>
+                        <div>
+                            <label for="nombre">Ingrese su nombre:</label><input type="text" id="nombre" name="nombre" placeholder="pepito">
+                        </div>
+                        <div>
+                            <label for="apellido">Ingrese su apellido:</label><input type="text" id="apellido" name="apellido" placeholder="Cascardo">
+                        </div>
+                        <div>
+                            <label for="correo">Ingrese su correo</label><input type="email" id="correo" name="correo" placeholder="pepito@gmail.com">
+                        </div>
+                        <div>
+                            <label for="producto">Ingrese el producto deseado:</label><select name="producto" id="producto">
+                                <option value="Bebida">Bebida</option>
+                                <option value="Verdura">Verdura</option>
+                                <option value="Tecno">Tecno</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="mensaje">Ingrese un mensaje:</label><textarea name="mensaje" id="mensaje"></textarea>
+                        </div>
+                        <div>
+                            <input type="submit" value="Enviar datos" class="boton">
+                            <input type="button" value="Modo oscuro" class="boton" id="botonModo">
+                        </div>
+                    </form>
+                </div>
+                <div>
+                    <div class="contenedor-mapa"><i class="fa-solid fa-location-dot"></i><p>Constitucion CABA</p></div>
+                    <span class="texto-chico"><p>Direccion</p></span>
+                    <div class="contenedor-mapa"><i class="fa-solid fa-envelope"></i><p>pepito@gmail.com</p></div>
+                    <span class="texto-chico"><p>Email</p></span>
+                    <div class="contenedor-mapa"><i class="fa-regular fa-clock"></i><p>Lun a Sab de 8 a 20 hs.</p></div>
+                    <span class="texto-chico"><p>Horario</p></span>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d820.8705989107793!2d-58.382421052749066!3d-34.61724793325133!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb4a694ab7c1%3A0x576643d06c9ed774!2sEl%20rancherito!5e0!3m2!1ses-419!2sar!4v1764795609459!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#hero"><img src="./img/logo.jpg" alt="logo-de-pagina"></a>
+        <div>
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+        <p>Todos los derechos reservados &copy; 2026</p>
+    </footer>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
